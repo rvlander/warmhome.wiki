@@ -1,0 +1,30 @@
+## Device 1 ##
+### Temperature sensor ###
+BS18B20
+http://www.ebay.fr/itm/10Pcs-Waterproof-DS18B20-Capteur-de-Temperature-Cable-100-cm-Sensor-Thermometre-/400926796157?hash=item5d5919697d:g:LwoAAOxyn~pRzjrT
+### Wifi module + micro ###
+ESP8266
+ESP-12E: with 11 GPIO but more expensive (+SPI +ADC)
+http://www.ebay.fr/sch/i.html?_odkw=ESP8266&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XESP8266+ESP+12+E.TRS0&_nkw=ESP8266+ESP+12+E&_sacat=0
+ESP-01 cheaper (2GPIO, one shared)
+http://www.ebay.fr/itm/5pcs-ESP8266-Serial-WIFI-Wireless-Transceiver-Module-WIFI-ESP-01-Support-AP-STA-/291362195261?hash=item43d68a473d:g:r1cAAOSwstxVFSb9
+
+### Relay module ###
+We chose one with opto for better isolation.
+http://www.ebay.fr/itm/5V-1-Channel-Module-de-relais-de-haut-niveau-Triger-Optocoupleur-pour-Arduino-BA-/301845679444?hash=item4647678d54:g:I7MAAOSwpDdVRYi1
+
+### 5V to 3.3V converter ###
+http://www.ebay.fr/itm/5Pcs-5V-To-3-3V-DC-DC-AMS1117-800MA-Step-Down-Power-Supply-Buck-Module-/111679704847?hash=item1a00a10f0f:g:hZEAAOSwZd1VY3BV
+
+### 240V AC to 5V ###
+http://www.ebay.fr/itm/100-240V-0-3A-DC-5V-2A-EU-US-Plug-USB-Power-Supply-Adapter-Converter-Charger-F2-/161846536529?hash=item25aece2951:g:DrkAAOSwN81WD83v
+
+### Connectique ###
+http://www.ebay.fr/itm/Lot-de-10-paires-Barrettes-Male-femelle-doite-Secable-de-40pts-au-pas-de-2-54mm-/230930134479?hash=item35c48235cf:g:x4UAAOSw7FRWZlV4
+http://www.ebay.fr/itm/4-x-Stripboard-Strip-Matrix-Vero-Board-Large-100-x-160mm-Quality-/361175545093?hash=item5417bd7505:m:mZX5bHmZqrKsXHEvMAPwT1Q
+
+## Device 2 ##
+Whatever PC running linux.
+
+## En plus ##
+http://www.ebay.fr/itm/Platine-dessai-Breadboard-power-supply-module-5V-3-3V-Pour-MB102-Bread-board-/281907012962?hash=item41a2f7a562:g:7JAAAOxy7vJTebOb
