@@ -3,10 +3,11 @@
 BS18B20
 http://www.ebay.fr/itm/10Pcs-Waterproof-DS18B20-Capteur-de-Temperature-Cable-100-cm-Sensor-Thermometre-/400926796157?hash=item5d5919697d:g:LwoAAOxyn~pRzjrT
 ### Wifi module + micro ###
-ESP8266
-ESP-12E: with 11 GPIO but more expensive (+SPI +ADC)
-http://www.ebay.fr/sch/i.html?_odkw=ESP8266&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.XESP8266+ESP+12+E.TRS0&_nkw=ESP8266+ESP+12+E&_sacat=0
-ESP-01 cheaper (2GPIO, one shared)
+#### ESP8266 ####
+* ESP-12E: with 11 GPIO but more expensive (+SPI +ADC)
+http://www.ebay.fr/itm/5PCS-ESP8266-ESP-12E-Wireless-Remote-Serial-WIFI-Module-Transceiver-Board-Module-/171981858627?hash=item280aeae743:g:on4AAOSwAYtWMJnq
+OR
+* ESP-01 cheaper (2GPIO, one shared)
 http://www.ebay.fr/itm/5pcs-ESP8266-Serial-WIFI-Wireless-Transceiver-Module-WIFI-ESP-01-Support-AP-STA-/291362195261?hash=item43d68a473d:g:r1cAAOSwstxVFSb9
 
 ### Relay module ###
