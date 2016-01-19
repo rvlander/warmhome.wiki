@@ -1,18 +1,18 @@
 # Three(3) devices
 
-## Warmhome station
+## Warmhome station (30€)
 
 Whatever PC running linux, for example Raspberry Pi 1/2.
 TODO add a link to the software here.
 
 ## Connected heating switch
 
-### Relay module
+### Relay module (1,68€)
 
 We chose one with opto for better isolation.
 [Buy here](http://www.ebay.fr/itm/5V-1-Channel-Module-de-relais-de-haut-niveau-Triger-Optocoupleur-pour-Arduino-BA-/301845679444?hash=item4647678d54:g:I7MAAOSwpDdVRYi1)
 
-### Wifi module + micro
+### Wifi module + micro (5 -> 12€ for the cheapest)
 #### ESP8266
 
 * ESP-12E: with 11 GPIO but more expensive (+SPI +ADC)
@@ -21,21 +21,21 @@ We chose one with opto for better isolation.
 * ESP-01 cheaper (2GPIO, one shared)
 [Buy here](http://www.ebay.fr/itm/5pcs-ESP8266-Serial-WIFI-Wireless-Transceiver-Module-WIFI-ESP-01-Support-AP-STA-/291362195261?hash=item43d68a473d:g:r1cAAOSwstxVFSb9)
 
-### 5V to 3.3V converter
+### 5V to 3.3V converter (5 -> 7,69€)
 
 [Buy here](http://www.ebay.fr/itm/5Pcs-5V-To-3-3V-DC-DC-AMS1117-800MA-Step-Down-Power-Supply-Buck-Module-/111679704847?hash=item1a00a10f0f:g:hZEAAOSwZd1VY3BV)
 
-### 240V AC to 5V
+### 240V AC to 5V (1,83€)
 
 [Buy here](http://www.ebay.fr/itm/100-240V-0-3A-DC-5V-2A-EU-US-Plug-USB-Power-Supply-Adapter-Converter-Charger-F2-/161846536529?hash=item25aece2951:g:DrkAAOSwN81WD83v)
 
 ## Connected thermometer
-### Temperature sensor
+### Temperature sensor (10 -> 14,75€)
 
 BS18B20
 [Buy here](http://www.ebay.fr/itm/10Pcs-Waterproof-DS18B20-Capteur-de-Temperature-Cable-100-cm-Sensor-Thermometre-/400926796157?hash=item5d5919697d:g:LwoAAOxyn~pRzjrT)
 
-### Wifi module + micro
+### Wifi module + micro (5 -> 12€ for the cheapest)
 #### ESP8266
 
 * ESP-12E: with 11 GPIO but more expensive (+SPI +ADC)
@@ -44,11 +44,11 @@ BS18B20
 * ESP-01 cheaper (2GPIO, one shared)
 [Buy here](http://www.ebay.fr/itm/5pcs-ESP8266-Serial-WIFI-Wireless-Transceiver-Module-WIFI-ESP-01-Support-AP-STA-/291362195261?hash=item43d68a473d:g:r1cAAOSwstxVFSb9)
 
-### 5V to 3.3V converter
+### 5V to 3.3V converter (5 -> 7,69€)
 
 [Buy here](http://www.ebay.fr/itm/5Pcs-5V-To-3-3V-DC-DC-AMS1117-800MA-Step-Down-Power-Supply-Buck-Module-/111679704847?hash=item1a00a10f0f:g:hZEAAOSwZd1VY3BV)
 
-### 240V AC to 5V
+### 240V AC to 5V (1,83€)
 
 [Buy here](http://www.ebay.fr/itm/100-240V-0-3A-DC-5V-2A-EU-US-Plug-USB-Power-Supply-Adapter-Converter-Charger-F2-/161846536529?hash=item25aece2951:g:DrkAAOSwN81WD83v)
 
