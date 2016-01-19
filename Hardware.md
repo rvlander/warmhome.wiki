@@ -29,7 +29,7 @@ We chose one with opto for better isolation.
 
 [Buy here](http://www.ebay.fr/itm/100-240V-0-3A-DC-5V-2A-EU-US-Plug-USB-Power-Supply-Adapter-Converter-Charger-F2-/161846536529?hash=item25aece2951:g:DrkAAOSwN81WD83v)
 
-## Connect thermometer
+## Connected thermometer
 ### Temperature sensor
 
 BS18B20
