@@ -1,6 +1,6 @@
 # Three(3) devices
 
-## Warmhome station (30€)
+## Warmhome station (~30€)
 
 Whatever PC running linux, for example Raspberry Pi 1/2.
 TODO add a link to the software here.
