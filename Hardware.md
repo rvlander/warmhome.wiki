@@ -52,7 +52,7 @@ BS18B20
 
 [Buy here](http://www.ebay.fr/itm/100-240V-0-3A-DC-5V-2A-EU-US-Plug-USB-Power-Supply-Adapter-Converter-Charger-F2-/161846536529?hash=item25aece2951:g:DrkAAOSwN81WD83v)
 
-### Connectivity
+## Connectivity
 
 [Lot de 10 paires Barrettes Mâle femelle doite Sécable de 40pts au pas de 2.54mm](http://www.ebay.fr/itm/Lot-de-10-paires-Barrettes-Male-femelle-doite-Secable-de-40pts-au-pas-de-2-54mm-/230930134479?hash=item35c48235cf:g:x4UAAOSw7FRWZlV4)
 
